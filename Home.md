@@ -1,2 +1,2 @@
 # Table of contents
-* [[Build instructions|Build instructions]]
+* [[Build instructions]]
