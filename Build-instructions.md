@@ -41,10 +41,13 @@
     * Download the `google-services.json` file and place it in the `app` folder. You can simply ignore the other steps.
     
 * Build the app
-    * On Windows, execute `gradlew.bat`
-    * On Linux, change to the directory where you cloned BetterUntis and type:
+    * On Windows, open cmd and change to the directory where you cloned BetterUntis. Then type:
     ````
-    ./gradlew assembleRelease
+    gradlew.bat build
+    ````
+    * On Linux, open the terminal and change to the directory where you cloned BetterUntis. Then type:
+    ````
+    ./gradlew build
     ````
 
 * The final APK is located in `app/build/outputs/apk`.
