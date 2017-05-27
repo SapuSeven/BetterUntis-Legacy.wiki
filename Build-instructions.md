@@ -6,7 +6,10 @@
     sudo apt-get install openjdk-8-jre
     ````
 
-* Clone the [source repository](http://github.com/SapuSeven/BetterUntis) from Github. 
+* Install the Android SDK
+    * Download the latest SDK tools from [here](https://developer.android.com/studio/#command-tools).
+
+* Clone the [source repository](http://github.com/SapuSeven/BetterUntis) from Github
     * On the command line, enter:
     ````
     git clone https://github.com/SapuSeven/BetterUntis.git
