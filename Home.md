@@ -1,1 +1,2 @@
-Welcome to the BetterUntis wiki!
+# Table of contents
+* [[Build instructions|Build instructions]]
