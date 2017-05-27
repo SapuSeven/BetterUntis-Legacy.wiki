@@ -1,8 +1,8 @@
 * Install Java 8
-    * On Windows, install the latest [JRE 8](http://www.oracle.com/technetwork/java/javase/downloads) from Oracle. 
+    * On Windows, install the latest [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads) from Oracle. 
     * On Linux, you can just install OpenJDK 8:
     ````
-    sudo apt-get install openjdk-8-jre
+    sudo apt-get install openjdk-8-jdk
     ````
 
 * Install the Android SDK
@@ -13,6 +13,7 @@
     export ANDROID_HOME="[your path to the SDK folder]"
     mkdir "$ANDROID_HOME/licenses"
     echo -e "\n8933bad161af4178b1185d1a37fbf41ea5269c55" > "$ANDROID_HOME/licenses/android-sdk-license"
+    "$ANDROID_HOME/tools/bin/sdkmanager" "extras;google;m2repository"
     ````
     _Tip: you can add the first command to your `~/.bashrc-file` to remain the variable after a reboot._
 
@@ -22,6 +23,7 @@
         ````
         mkdir "%ANDROID_HOME%\licenses"
         echo |set /p="8933bad161af4178b1185d1a37fbf41ea5269c55" > "%ANDROID_HOME%\licenses\android-sdk-license"
+        "%ANDROID_HOME%\tools\bin\sdkmanager.exe" "extras;google;m2repository"
         ````
 
 * Clone the [source repository](http://github.com/SapuSeven/BetterUntis) from Github
@@ -31,16 +33,18 @@
     ````
     * Otherwise, you may be able to clone the repository using a GUI or by downloading the source directly from GitHub.
 
-* When building for the first time, you'll need to have an internet connection, because additional files need to be downloaded. 
+* When building for the first time, you'll need to have an Internet connection, because additional files need to be downloaded. 
 
 * Connect your own Google Firebase Account
     * Login to your [Google Firebase](https://firebase.google.com/) account or create one.
     * Create a new project and add this app to it.
-    * Download the `google-services.json` file and put it into the `app` folder. You can simply ignore the other steps.
+    * Download the `google-services.json` file and place it in the `app` folder. You can simply ignore the other steps.
     
 * Build the app
     * On Windows, execute `gradlew.bat`
     * On Linux, change to the directory where you cloned BetterUntis and type:
     ````
-    ./gradlew
+    ./gradlew assembleRelease
     ````
+
+* The final APK is located in `app/build/outputs/apk`.
