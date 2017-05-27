@@ -1,6 +1,5 @@
 * Install Java 8
     * On Windows, install the latest [JRE 8](http://www.oracle.com/technetwork/java/javase/downloads) from Oracle. 
-    * On Mac OS X, download and install [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads). 
     * On Linux, you can just install OpenJDK 8:
     ````
     sudo apt-get install openjdk-8-jre
@@ -8,12 +7,29 @@
 
 * Install the Android SDK
     * Download the latest SDK tools from [here](https://developer.android.com/studio/#command-tools).
+    * Extract the ZIP file in a new folder (`android-sdk` for example). This is your SDK folder.
+    * On Linux, open the terminal and enter:
+    ````
+    export ANDROID_HOME="[your path to the SDK folder]"
+    mkdir "$ANDROID_HOME/licenses"
+    echo -e "\n8933bad161af4178b1185d1a37fbf41ea5269c55" > "$ANDROID_HOME/licenses/android-sdk-license"
+    ````
+    _Tip: you can add the first command to your `~/.bashrc-file` to remain the variable after a reboot._
+
+    * On Windows:
+        * Add ANDROID_HOME as a new system variable and set it to your path to the SDK folder.
+        * Open cmd and enter:
+        ````
+        mkdir "%ANDROID_HOME%\licenses"
+        echo |set /p="8933bad161af4178b1185d1a37fbf41ea5269c55" > "%ANDROID_HOME%\licenses\android-sdk-license"
+        ````
 
 * Clone the [source repository](http://github.com/SapuSeven/BetterUntis) from Github
     * On the command line, enter:
     ````
     git clone https://github.com/SapuSeven/BetterUntis.git
     ````
+    * Otherwise, you may be able to clone the repository using a GUI or by downloading the source directly from GitHub.
 
 * When building for the first time, you'll need to have an internet connection, because additional files need to be downloaded. 
 
@@ -22,7 +38,9 @@
     * Create a new project and add this app to it.
     * Download the `google-services.json` file and put it into the `app` folder. You can simply ignore the other steps.
     
-* Open a terminal/console/command prompt, change to the directory where you cloned BetterUntis, and type:
+* Build the app
+    * On Windows, execute `gradlew.bat`
+    * On Linux, change to the directory where you cloned BetterUntis and type:
     ````
     ./gradlew
     ````
