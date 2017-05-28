@@ -15,7 +15,7 @@
     echo -e "\n8933bad161af4178b1185d1a37fbf41ea5269c55" > "$ANDROID_HOME/licenses/android-sdk-license"
     "$ANDROID_HOME/tools/bin/sdkmanager" "extras;google;m2repository"
     ````
-    _Tip: you can add the first command to your `~/.bashrc-file` to remain the variable after a reboot._
+    _Tip: you can add the first command to your `~/.bashrc`-file to remain the variable after a reboot._
 
     * On Windows:
         * Add ANDROID_HOME as a new system variable and set it to your path to the SDK folder.
