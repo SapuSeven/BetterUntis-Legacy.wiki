@@ -39,7 +39,17 @@
     * Login to your [Google Firebase](https://firebase.google.com/) account or create one.
     * Create a new project and add this app to it.
     * Download the `google-services.json` file and place it in the `app` folder. You can simply ignore the other steps.
-    
+
+* Connect your own Fabric Account
+    * Login to your [Fabric](https://fabric.io/) account or create one.
+    * Follow the instructions and get your API Key and API Secret [here](https://www.fabric.io/settings/organizations).
+    * Create the file `fabric.properties` and place it in the `app` folder. Fill it with the following content:
+    ````
+    # suppress inspection "UnusedProperty" for whole file
+    apiKey=[your API Key]
+    apiSecret=[your API Secret]
+    ````
+
 * Build the app
     * On Windows, open cmd and change to the directory where you cloned BetterUntis. Then type:
     ````
