@@ -33,8 +33,6 @@
     ````
     * Otherwise, you may be able to clone the repository using a GUI or by downloading the source directly from GitHub.
 
-* When building for the first time, you'll need to have an Internet connection, because additional files need to be downloaded. 
-
 * Connect your own Google Firebase Account
     * Login to your [Google Firebase](https://firebase.google.com/) account or create one.
     * Create a new project and add this app to it.
@@ -59,5 +57,7 @@
     ````
     ./gradlew build
     ````
+
+_When building for the first time, you'll need to have a connection to the internet, because additional files need to be downloaded._
 
 * The final APK is located in `app/build/outputs/apk`.
