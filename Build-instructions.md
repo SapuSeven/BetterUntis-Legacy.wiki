@@ -35,14 +35,14 @@
 
 * Connect your own Google Firebase Account
 
-    _You can skip this step if you comment out or delete the line `apply plugin: 'com.google.gms.google-services'` at the end of `app/build.gradle`._
+    _You can choose to enable or disable Firebase by changing the value of `enableFirebase` at the top of `app/build.gradle`. If you disable Firebase, you can skip this step._
     * Login to your [Google Firebase](https://firebase.google.com/) account or create one.
     * Create a new project and add this app to it.
     * Download the `google-services.json` file and place it in the `app` folder. You can simply ignore the other steps.
 
 * Connect your own Fabric Account
 
-    _This step is optional._
+    _You can choose to enable or disable Fabric by changing the value of `enableFabric` at the top of `app/build.gradle`. If you disable Fabric, you can skip this step._
     * Login to your [Fabric](https://fabric.io/) account or create one.
     * Follow the instructions and get your API Key and API Secret [here](https://www.fabric.io/settings/organizations).
     * Create the file `fabric.properties` and place it in the `app` folder. Fill it with the following content:
@@ -61,6 +61,8 @@
     ````
     ./gradlew build
     ````
+
+    Alternatively, you can build the debug version by executing `gradlew assembleDebug`.
 
     _When building for the first time, you'll need to have a connection to the internet, because additional files need to be downloaded._
 
